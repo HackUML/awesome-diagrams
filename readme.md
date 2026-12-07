@@ -51,6 +51,7 @@
 ## Free Diagramming
 
 - [PasteZap Flowchart Maker](https://pastezap.com/tools/flowchart-maker/) - Browser-based Mermaid flowchart editor with an add-step form and SVG/PNG export.
+- [Slatebox](https://slatebox.com/) - Open-source (MIT) real-time team canvas for flowcharts, mind maps and whiteboards, with Mermaid import and export.
 
 ## Misc
 
